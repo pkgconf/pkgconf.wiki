@@ -21,6 +21,12 @@ The gears on this are starting to churn.  People are seeing the immediate benefi
 * Support for features distributions need which are unavailable in pkg-config.
 * Strong test-driven development including strong testing against prior regressions.
 
+#### Current state of pkgconf in distributions
+
+* [Gentoo](http://gentoo.org) - In portage tree ( http://packages.gentoo.org/package/dev-util/pkgconf ), currently available as an alternative to fd.o pkg-config
+* [FreeBSD](http://freebsd.org) - Being proposed as a replacement for pkg-config currently. Not yet in ports tree.
+* [ArchLinux](http://archlinux.org) - In Arch User Repository ( https://aur.archlinux.org/packages.php?ID=60768 ), maintained by an Archlinux Trusted User.
+
 If you want to help convince distributions to switch, those are some good advocacy points to use.
 
 ## Longer-term goals (in order)
