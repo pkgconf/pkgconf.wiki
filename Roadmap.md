@@ -54,3 +54,7 @@ int main(int argc, const char *argv[])
 Wouldn't it be great?  I think it would be.
 
 So, essentially, what `pkgconf` is about is making our toolchain not suck, so we can have code that is more direct and to the point.
+
+### Framework discovery for IDEs (if you use such things)
+
+Imagine if you could just add some framework's features by checking a box in Anjuta or whatever.  With libpkgconf, it can be possible.
