@@ -33,7 +33,7 @@ Allow other frontends to the pkg-config data, this is a critical component for f
 
 An initial step is to eventually add a `-framework` option to GCC or Clang (well, really both in reality), so that instead of having a bunch of CFLAGS on the compiler commandline, we can have:
 
-```$ gcc -o mygtkapp mygtkapp.c -framework gtk+-3.0```
+`$ gcc -o mygtkapp mygtkapp.c -framework gtk+-3.0`
 
 To build a GTK app.
 
