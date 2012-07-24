@@ -58,3 +58,7 @@ So, essentially, what `pkgconf` is about is making our toolchain not suck, so we
 ### Framework discovery for IDEs (if you use such things)
 
 Imagine if you could just add some framework's features by checking a box in Anjuta or whatever.  With libpkgconf, it can be possible.
+
+### Framework discovery for package managers
+
+The data that pkgconf can provide may be useful to package managers and build systems.
