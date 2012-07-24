@@ -28,3 +28,29 @@ If you want to help convince distributions to switch, those are some good advoca
 ### libpkgconf library
 
 Allow other frontends to the pkg-config data, this is a critical component for future plans.
+
+### Toolchain direct integration
+
+An initial step is to eventually add a `-framework` option to GCC or Clang (well, really both in reality), so that instead of having a bunch of CFLAGS on the compiler commandline, we can have:
+
+```$ gcc -o mygtkapp mygtkapp.c -framework gtk+-3.0```
+
+To build a GTK app.
+
+The next steps are obvious, define dependencies in the source and object units themselves.  Managed C++ has the `using` keyword for this.  Imagine the following C code:
+
+```C
+#using "gtk+-3.0";
+
+GtkWidget *window;
+
+int main(int argc, const char *argv[])
+{
+    gtk_init(&argc, &argv);
+    ...;
+}
+```
+
+Wouldn't it be great?  I think it would be.
+
+So, essentially, what `pkgconf` is about is making our toolchain not suck, so we can have code that is more direct and to the point.
