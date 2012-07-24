@@ -26,6 +26,7 @@ The gears on this are starting to churn.  People are seeing the immediate benefi
 * [Gentoo](http://gentoo.org) - In portage tree ( http://packages.gentoo.org/package/dev-util/pkgconf ), currently available as an alternative to fd.o pkg-config
 * [FreeBSD](http://freebsd.org) - Being proposed as a replacement for pkg-config currently. Not yet in ports tree.
 * [ArchLinux](http://archlinux.org) - In Arch User Repository ( https://aur.archlinux.org/packages.php?ID=60768 ), maintained by an Archlinux Trusted User.
+* [Sabotage](https://github.com/rofl0r/sabotage) - fully replacing pkg-config.
 
 If you want to help convince distributions to switch, those are some good advocacy points to use.
 
