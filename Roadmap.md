@@ -25,6 +25,7 @@ The gears on this are starting to churn.  People are seeing the immediate benefi
 
 * [FreeBSD](http://freebsd.org) - pkgconf has replaced pkg-config entirely.  There is no more pkg-config in tree.
 * [Gentoo](http://gentoo.org) - In portage tree ( http://packages.gentoo.org/package/dev-util/pkgconf ), currently available as an alternative to fd.o pkg-config
+* [Funtoo](http://funtoo.org) - Replaced pkg-config entirely.
 * [ArchLinux](http://archlinux.org) - In Arch User Repository ( https://aur.archlinux.org/packages.php?ID=60768 ), maintained by an Archlinux Trusted User.
 * [Sabotage](https://github.com/rofl0r/sabotage) - fully replacing pkg-config.
 
