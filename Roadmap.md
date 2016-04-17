@@ -29,7 +29,7 @@ The gears on this are starting to churn.  People are seeing the immediate benefi
 * [Funtoo](http://funtoo.org) - Replaced pkg-config entirely.
 * [ArchLinux](http://archlinux.org) - In Arch User Repository ( https://aur.archlinux.org/packages.php?ID=60768 ), maintained by an Archlinux Trusted User.
 * [Sabotage](https://github.com/rofl0r/sabotage) - fully replacing pkg-config.
-* [pkgsrc](http://pkgsrc.se/wip/pkgconf) currently only in wip, this bring pkgconf available to all platforms supported by pkgsrc (including NetBSD and Dragonfly)
+* [pkgsrc](http://pkgsrc.se/wip/pkgconf) default provider for pkg-config functionality. his bring pkgconf available to all platforms supported by pkgsrc (including NetBSD and Dragonfly)
 
 If you want to help convince distributions to switch, those are some good advocacy points to use.
 
