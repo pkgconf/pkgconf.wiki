@@ -20,7 +20,7 @@ Some points for distributions to consider are:
 * Reduced circular dependencies in the toolchain stack.
 * Support for features distributions need which are unavailable in pkg-config.
 * Strong test-driven development including strong testing against prior regressions.
-* Responsive development team that responds quickly to distribution issues.
+* Responsive development team that responds quickly to distribution issues.  For example, emergency problems in distributions or build environments could be reported to `#pkgconf` on `irc.freenode.net` and mitigated in real time.
 
 #### Current state of pkgconf in distributions
 
