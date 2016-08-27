@@ -32,7 +32,7 @@ Some points for distributions to consider are:
 * [Sabotage](https://github.com/rofl0r/sabotage) - fully replacing pkg-config.
 * [pkgsrc](http://pkgsrc.se/wip/pkgconf) default provider for pkg-config functionality. his bring pkgconf available to all platforms supported by pkgsrc (including NetBSD and Dragonfly)
 * [OpenMandriva](http://openmandriva.org) - fully replacing pkg-config in the next release
-* [Fedora](http://fedora.org) - pkgconf package available in COPR as an alternative to fd.o pkg-config
+* [Fedora](http://getfedora.org) - pkgconf package available in COPR as an alternative to fd.o pkg-config
 * [Debian](http://debian.org) - pkgconf package available as an alternative to fd.o pkg-config
 * [Ubuntu](http://ubuntu.com) - pkgconf package available in `universe` as an alternative to fd.o pkg-config
 
