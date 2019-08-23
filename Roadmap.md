@@ -28,7 +28,7 @@ Some points for distributions to consider are:
 * [Alpine](http://alpinelinux.org) - pkgconf has replaced pkg-config entirely.
 * [Gentoo](http://gentoo.org) - In portage tree ( http://packages.gentoo.org/package/dev-util/pkgconf ), currently available as an alternative to fd.o pkg-config
 * [Funtoo](http://funtoo.org) - Replaced pkg-config entirely.
-* [ArchLinux](http://archlinux.org) - pkgconf package available in the community repository as an alternative to pkg-config
+* [ArchLinux](http://archlinux.org) - pkgconf has replaced pkg-config entirely. There is no more pkg-config available, even in the AUR.
 * [Sabotage](https://github.com/rofl0r/sabotage) - fully replacing pkg-config.
 * [pkgsrc](http://pkgsrc.se/wip/pkgconf) default provider for pkg-config functionality. his bring pkgconf available to all platforms supported by pkgsrc (including NetBSD and Dragonfly)
 * [OpenMandriva](http://openmandriva.org) - fully replacing pkg-config in the next release
