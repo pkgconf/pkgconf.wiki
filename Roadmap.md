@@ -33,6 +33,7 @@ Some points for distributions to consider are:
 * [pkgsrc](http://pkgsrc.se/wip/pkgconf) default provider for pkg-config functionality. his bring pkgconf available to all platforms supported by pkgsrc (including NetBSD and Dragonfly)
 * [OpenMandriva](http://openmandriva.org) - fully replaced pkg-config in OpenMandriva Lx 4
 * [Fedora](http://getfedora.org) - [pkgconf replaced pkg-config entirely in Fedora 26](https://fedoraproject.org/wiki/Changes/pkgconf_as_system_pkg-config_implementation). There is no more pkg-config in F26+.
+* [RHEL](https://www.redhat.com/en/technologies/linux-platforms/enterprise-linux) - pkgconf replaced pkg-config entirely in RHEL 8 and derivatives.
 * [Mageia](http://mageia.org) - pkgconf fully replaced pkg-config in Mageia 7.
 * [openSUSE](http://opensuse.org) - pkgconf fully replaced pkg-config in Tumbleweed, will replace pkg-config in next major Leap release.
 * [Debian](http://debian.org) - pkgconf package available as an alternative to fd.o pkg-config
